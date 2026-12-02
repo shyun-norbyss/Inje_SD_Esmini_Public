@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSCENARIO>
+  <FileHeader author="김성현" date="2026-08-05T21:56:22" description="Created with AVL Scenario Designer" revMajor="1" revMinor="3">
+    <License name="" resource="" spdxId=""></License>
+  </FileHeader>
+  <ParameterDeclarations>
+    <ParameterDeclaration name="Target_Init_Speed" parameterType="double" value="9.876543209876544"/>
+  </ParameterDeclarations>
+  <CatalogLocations/>
+  <RoadNetwork>
+    <LogicFile filepath="Straight 2-lane Highway.xodr"/>
+    <SceneGraphFile filepath=""/>
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle name="Ego" vehicleCategory="car" mass="1470.0">
+        <ParameterDeclarations/>
+        <BoundingBox>
+          <Center x="1.3105" y="0.0" z="0.76"/>
+          <Dimensions width="1.7850000000000001" length="4.313" height="1.52"/>
+        </BoundingBox>
+        <Axles>
+          <FrontAxle maxSteering="0.6108652381980153" wheelDiameter="0.508" trackWidth="1.543" positionX="2.621" positionZ="0.254"/>
+          <RearAxle maxSteering="0.0" wheelDiameter="0.508" trackWidth="1.514" positionX="0.0" positionZ="0.254"/>
+        </Axles>
+        <Performance maxSpeed="69.44444444444444" maxAcceleration="4.5" maxDeceleration="8.0"/>
+        <Properties/>
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="Target">
+      <Vehicle name="Target" vehicleCategory="car" mass="1470.0">
+        <ParameterDeclarations/>
+        <BoundingBox>
+          <Center x="1.3105" y="0.0" z="0.76"/>
+          <Dimensions width="1.7850000000000001" length="4.313" height="1.52"/>
+        </BoundingBox>
+        <Axles>
+          <FrontAxle maxSteering="0.6108652381980153" wheelDiameter="0.508" trackWidth="1.543" positionX="2.621" positionZ="0.254"/>
+          <RearAxle maxSteering="0.0" wheelDiameter="0.508" trackWidth="1.514" positionX="0.0" positionZ="0.254"/>
+        </Axles>
+        <Performance maxSpeed="69.44444444444444" maxAcceleration="4.5" maxDeceleration="8.0"/>
+        <Properties/>
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="Van 1">
+      <Vehicle name="Van 1" vehicleCategory="van" mass="1836.0">
+        <ParameterDeclarations/>
+        <BoundingBox>
+          <Center x="2.134" y="0.0" z="1.1025"/>
+          <Dimensions width="2.04" length="5.96" height="2.205"/>
+        </BoundingBox>
+        <Axles>
+          <FrontAxle maxSteering="0.5235987755982988" wheelDiameter="0.43179999999999996" trackWidth="1.543" positionX="4.268" positionZ="0.21589999999999998"/>
+          <RearAxle maxSteering="0.0" wheelDiameter="0.43179999999999996" trackWidth="1.514" positionX="0.0" positionZ="0.21589999999999998"/>
+        </Axles>
+        <Performance maxSpeed="55.55555555555556" maxAcceleration="4.5" maxDeceleration="8.0"/>
+        <Properties/>
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="1000000" s="32.920013427734375" laneId="-2" offset="-0.08736276626586914">
+                  <Orientation type="relative"/>
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0.0" dynamicsDimension="time" followingMode="position"/>
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="13.88888888888889"/>
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="Target">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="1000000" s="6.97894287109375" laneId="-1" offset="0.059348344802856445">
+                  <Orientation type="relative"/>
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0.0" dynamicsDimension="time" followingMode="position"/>
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$Target_Init_Speed"/>
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="Van 1">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="1000000" s="70.19479370117188" laneId="-2" offset="0.005347728729248047">
+                  <Orientation type="relative"/>
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0.0" dynamicsDimension="time" followingMode="position"/>
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="13.88888888888889"/>
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="Story 1">
+      <ParameterDeclarations/>
+      <Act name="Act 1">
+        <ManeuverGroup name="Group 1" maximumExecutionCount="1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Target"/>
+          </Actors>
+          <Maneuver name="Maneuver 1">
+            <ParameterDeclarations/>
+            <Event name="Event 1" priority="parallel" maximumExecutionCount="1">
+              <Action name="Lane Change">
+                <PrivateAction>
+                  <LateralAction>
+                    <LaneChangeAction>
+                      <LaneChangeActionDynamics dynamicsShape="cubic" value="20.0" dynamicsDimension="distance" followingMode="position"/>
+                      <LaneChangeTarget>
+                        <AbsoluteTargetLane value="-2"/>
+                      </LaneChangeTarget>
+                    </LaneChangeAction>
+                  </LateralAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="Simulation Time" conditionEdge="none" delay="0.0">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="6.66" rule="greaterOrEqual"/>
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+            <Event name="Event 2" priority="parallel" maximumExecutionCount="1">
+              <Action name="Speed Change">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="cubic" value="3.0" dynamicsDimension="time" followingMode="position"/>
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="13.88888888888889"/>
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="Storyboard Element State" conditionEdge="rising" delay="0.0">
+                    <ByValueCondition>
+                      <StoryboardElementStateCondition storyboardElementType="event" storyboardElementRef="Event 1" state="startTransition"/>
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger/>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <Condition name="Time limit" conditionEdge="rising" delay="0.0">
+          <ByValueCondition>
+            <SimulationTimeCondition value="40.0" rule="greaterOrEqual"/>
+          </ByValueCondition>
+        </Condition>
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>

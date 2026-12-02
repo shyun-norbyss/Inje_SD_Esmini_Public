@@ -1,0 +1,10 @@
+# esmini 실행 결과 (스크립트가 매번 새로 생성)
+results/
+log.txt
+*.dat
+*.csv
+!esmini-demo_Windows/**
+
+# 에디터 / OS
+.vscode/
+Thumbs.db

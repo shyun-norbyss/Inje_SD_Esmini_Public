@@ -1,0 +1,93 @@
+<OpenDRIVE>
+	<header revMajor="1" revMinor="6" />
+	<road id="1000000" length="800.0" name="Road 1" rule="RHT" junction="-1">
+		<planView>
+			<geometry length="800.0" s="0.0" hdg="0.0" x="0.0" y="0.0">
+				<line />
+			</geometry>
+		</planView>
+		<elevationProfile>
+			<elevation s="0.0" a="0.0" b="0.0" c="0.0" d="0.0" />
+		</elevationProfile>
+		<lanes>
+			<laneSection s="0.0">
+				<left>
+					<lane id="1" type="border" level="false">
+						<width sOffset="0.0" a="4.0" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="solid" sOffset="0.0" height="0.002" width="0.1" color="standard" laneChange="both" weight="standard">
+							<type name="solid" width="0.1">
+								<line length="2.0" space="0.0" width="0.1" tOffset="0.0" sOffset="0.0" color="standard" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+					<lane id="2" type="driving" level="false">
+						<width sOffset="0.0" a="3.5" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="broken" sOffset="0.0" height="0.002" width="0.1" color="white" laneChange="both" weight="standard">
+							<type name="broken" width="0.1">
+								<line length="2.0" space="5.0" width="0.1" tOffset="0.0" sOffset="0.0" color="white" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+					<lane id="3" type="driving" level="false">
+						<width sOffset="0.0" a="3.5" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="solid" sOffset="0.0" height="0.002" width="0.1" color="standard" laneChange="both" weight="standard">
+							<type name="solid" width="0.1">
+								<line length="2.0" space="0.0" width="0.1" tOffset="0.0" sOffset="0.0" color="standard" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+					<lane id="4" type="stop" level="false">
+						<width sOffset="0.0" a="0.5" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="solid" sOffset="0.0" height="0.002" width="0.1" color="standard" laneChange="both" weight="standard">
+							<type name="solid" width="0.1">
+								<line length="2.0" space="0.0" width="0.1" tOffset="0.0" sOffset="0.0" color="standard" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+				</left>
+				<center>
+					<lane id="0" type="none" level="false">
+						<roadMark type="solid" sOffset="0.0" height="0.002" width="0.1" color="standard" laneChange="both" weight="standard">
+							<type name="solid" width="0.1">
+								<line length="2.0" space="0.0" width="0.1" tOffset="0.0" sOffset="0.0" color="standard" />
+							</type>
+						</roadMark>
+					</lane>
+				</center>
+				<right>
+					<lane id="-1" type="driving" level="false">
+						<width sOffset="0.0" a="3.5" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="broken" sOffset="0.0" height="0.002" width="0.1" color="white" laneChange="both" weight="standard">
+							<type name="broken" width="0.1">
+								<line length="2.0" space="5.0" width="0.1" tOffset="0.0" sOffset="0.0" color="white" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+					<lane id="-2" type="driving" level="false">
+						<width sOffset="0.0" a="3.5" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="solid" sOffset="0.0" height="0.002" width="0.1" color="standard" laneChange="both" weight="standard">
+							<type name="solid" width="0.1">
+								<line length="2.0" space="0.0" width="0.1" tOffset="0.0" sOffset="0.0" color="standard" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+					<lane id="-3" type="stop" level="false">
+						<width sOffset="0.0" a="0.5" b="0.0" c="0.0" d="0.0" />
+						<roadMark type="solid" sOffset="0.0" height="0.002" width="0.1" color="standard" laneChange="both" weight="standard">
+							<type name="solid" width="0.1">
+								<line length="2.0" space="0.0" width="0.1" tOffset="0.0" sOffset="0.0" color="standard" />
+							</type>
+						</roadMark>
+						<material friction="0.7" sOffset="0.0" roughness="1.85" />
+					</lane>
+				</right>
+			</laneSection>
+		</lanes>
+	</road>
+</OpenDRIVE>

@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSCENARIO>
+  <FileHeader author="김성현" date="2026-08-05T21:56:23" description="Created with AVL Scenario Designer" revMajor="1" revMinor="3"/>
+  <ParameterValueDistribution>
+    <ScenarioFile filepath="Scenario 1.xosc"/>
+    <Deterministic>
+      <DeterministicMultiParameterDistribution>
+        <ValueSetDistribution>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="8.333333333333334"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="9.876543209876544"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="11.419753086419755"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="12.962962962962964"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="14.506172839506172"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="16.049382716049383"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="17.59259259259259"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="19.135802469135804"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="20.679012345679013"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="800.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="22.22222222222222"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="8.333333333333334"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="9.876543209876544"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="11.419753086419755"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="12.962962962962964"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="14.506172839506172"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="16.049382716049383"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="17.59259259259259"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="19.135802469135804"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="20.679012345679013"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="900.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="22.22222222222222"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="8.333333333333334"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="9.876543209876544"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="11.419753086419755"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="12.962962962962964"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="14.506172839506172"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="16.049382716049383"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="17.59259259259259"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="19.135802469135804"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="20.679012345679013"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1000.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="22.22222222222222"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="8.333333333333334"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="9.876543209876544"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="11.419753086419755"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="12.962962962962964"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="14.506172839506172"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="16.049382716049383"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="17.59259259259259"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="19.135802469135804"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="20.679012345679013"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1100.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="22.22222222222222"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="8.333333333333334"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="9.876543209876544"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="11.419753086419755"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="12.962962962962964"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="14.506172839506172"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="16.049382716049383"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="17.59259259259259"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="19.135802469135804"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="20.679012345679013"/>
+          </ParameterValueSet>
+          <ParameterValueSet>
+            <ParameterAssignment parameterRef="Road_length_m" value="1200.0"/>
+            <ParameterAssignment parameterRef="Target_Init_Speed" value="22.22222222222222"/>
+          </ParameterValueSet>
+        </ValueSetDistribution>
+      </DeterministicMultiParameterDistribution>
+    </Deterministic>
+  </ParameterValueDistribution>
+</OpenSCENARIO>
